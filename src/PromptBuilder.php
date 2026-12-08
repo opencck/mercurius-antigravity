@@ -10,7 +10,7 @@ namespace Mercurius\Antigravity;
  * into that one message.
  *
  * The folded history is marked up with tags that carry a mark made for this call. A result of a tool or a text of a
- * participant is untrusted: it may hold anything, a closing tag or a "system message" too. It does not know the mark,
+ * member is untrusted: it may hold anything, a closing tag or a "system message" too. It does not know the mark,
  * so it cannot end its own message or start another.
  *
  * spec: services/antigravity/BRIEF.md#промпт
