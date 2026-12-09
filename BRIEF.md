@@ -3,7 +3,7 @@
 ## Назначение и границы
 
 Модели плана Google Antigravity для агента: официальный клиент `agy` (Antigravity CLI) как одноразовый клиент одного
-вызова модели, за интерфейсом Chat Completions. Сервис Меркурия (сабмодуль `services/antigravity/`, профиль compose
+вызова модели, за интерфейсом Chat Completions. Сервис Меркуриуса (сабмодуль `services/antigravity/`, профиль compose
 `antigravity`), по умолчанию выключен. Цикл агента, инструменты, подтверждения и сжатие остаются у приложения: `agy`
 служит только моделью.
 
@@ -282,7 +282,7 @@ eligible for Antigravity, because it is not currently available in your location
 `composer check` — PHPUnit, PHPStan (max), Psalm (уровень 1) на подставном `agy`, без входа и без сети; то же в
 GitHub Actions на PHP 8.2.
 
-## Связь с Меркурием
+## Связь с Меркуриусом
 
 - [Google по подписке](../../brief/models.md#google-по-подписке) — решения владельца и что не берём.
 - [Модули: сервисы, MCP и скиллы](../../brief/skills-mcp.md#модули-сервисы-mcp-и-скиллы) — как сервис включается.
