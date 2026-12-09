@@ -3,7 +3,7 @@
 # mercurius-antigravity
 
 Models of a Google Antigravity plan for an agent: the official Antigravity CLI (`agy`) as a one-shot client of one
-model call, behind the Chat Completions API. A module of [Mercurius](https://github.com/opencck/mercurius), built on
+model call, behind the Chat Completions API. A service of [Mercurius](https://github.com/opencck/mercurius), built on
 [AMPHP](https://amphp.org). The agent loop, tools and confirmations stay with the application: `agy` is the model
 only.
 
@@ -11,9 +11,9 @@ only.
 
 The Antigravity Terms (section 6) and FAQ call access to the service through third-party software, and wrapping `agy`
 inside an application, a breach that can get the Antigravity and Gemini CLI accounts suspended or terminated. This
-module is off by default. Turn it on only on your own instance and only if you accept that risk; a separate Google
+service is off by default. Turn it on only on your own instance and only if you accept that risk; a separate Google
 account limits the loss and does not remove the risk. The allowed ways to use Gemini from an agent are an AI Studio
-key and Vertex — in Mercurius those are the `gemini:` and `vertex:` providers, and they need no module.
+key and Vertex — in Mercurius those are the `gemini:` and `vertex:` providers, and they need no service.
 
 ## What it does
 
@@ -57,7 +57,7 @@ Everything but `/health` needs `Authorization: Bearer <ANTIGRAVITY_TOKEN>`.
 
 | Variable | Default | What it is |
 |----------|---------|------------|
-| `ANTIGRAVITY_TOKEN` | — | The token of the module, 16+ characters; required |
+| `ANTIGRAVITY_TOKEN` | — | The token of the service, 16+ characters; required |
 | `ANTIGRAVITY_PORT`, `ANTIGRAVITY_HOST` | `8095`, `0.0.0.0` | Where the service listens |
 | `ANTIGRAVITY_HOME` | `/data/antigravity` | The home of the CLI: settings, log, sign-in. Keep it on a volume, mode 700 |
 | `ANTIGRAVITY_COMMAND` | `agy` | The CLI |

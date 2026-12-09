@@ -5,15 +5,15 @@
 # mercurius-antigravity
 
 为智能体提供 Google Antigravity 套餐中的模型：把官方 Antigravity CLI（`agy`）作为单次模型调用的一次性客户端，
-对外提供 Chat Completions 接口。它是 [Mercurius](https://github.com/opencck/mercurius) 的一个模块，基于
+对外提供 Chat Completions 接口。它是 [Mercurius](https://github.com/opencck/mercurius) 的一个服务，基于
 [AMPHP](https://amphp.org) 构建。智能体循环、工具和确认仍由应用负责：`agy` 只充当模型。
 
 ## 请先阅读：Google 的条款禁止这样做
 
 Antigravity 条款（第 6 节）和 FAQ 把通过第三方软件访问该服务、以及把 `agy` 封装进应用视为违约，可能导致
-Antigravity 和 Gemini CLI 账号被暂停或终止。本模块默认关闭。只在你自己的实例上、并且只有在你接受这一风险时才
+Antigravity 和 Gemini CLI 账号被暂停或终止。本服务默认关闭。只在你自己的实例上、并且只有在你接受这一风险时才
 启用它；单独的 Google 账号只能限制损失，不能消除风险。智能体使用 Gemini 的许可途径是 AI Studio 密钥和 Vertex：
-在 Mercurius 中即 `gemini:` 和 `vertex:` 提供方，它们不需要任何模块。
+在 Mercurius 中即 `gemini:` 和 `vertex:` 提供方，它们不需要任何服务。
 
 ## 它做什么
 
@@ -53,7 +53,7 @@ Antigravity 和 Gemini CLI 账号被暂停或终止。本模块默认关闭。�
 
 | 变量 | 默认值 | 含义 |
 |------|--------|------|
-| `ANTIGRAVITY_TOKEN` | — | 模块令牌，16 个字符以上；必填 |
+| `ANTIGRAVITY_TOKEN` | — | 服务令牌，16 个字符以上；必填 |
 | `ANTIGRAVITY_PORT`、`ANTIGRAVITY_HOST` | `8095`、`0.0.0.0` | 服务监听的位置 |
 | `ANTIGRAVITY_HOME` | `/data/antigravity` | CLI 的主目录：设置、日志、登录。请放在卷上，权限 700 |
 | `ANTIGRAVITY_COMMAND` | `agy` | CLI |
